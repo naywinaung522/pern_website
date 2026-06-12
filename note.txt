@@ -1,0 +1,22 @@
+pern-website/
+├── server/
+│   ├── index.js
+│   ├ package.json
+│   └── .env
+├── client/
+│   ├── public/
+│   │   └── index.html
+│   ├── src/
+│   │   ├── App.js
+│   │   ├── App.css
+│   │   ├── index.js
+│   │   ├── pages/
+│   │   │   ├── Home.js
+│   │   │   ├── Home.css
+│   │   │   ├── About.js
+│   │   │   └── About.css
+│   │   └── components/
+│   │       ├── Navbar.js
+│   │       └── Navbar.css
+│   └── package.json
+└── README.md
